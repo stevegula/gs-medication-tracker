@@ -1,0 +1,52 @@
+{
+  "projectType": "custom",
+  "schema": {
+    "primaryField": "medication",
+    "fields": [
+      {
+        "key": "medication",
+        "label": "Medication",
+        "type": "string",
+        "required": true
+      },
+      {
+        "key": "dosage",
+        "label": "Dosage",
+        "type": "string",
+        "required": true,
+        "listDisplay": true
+      },
+      {
+        "key": "time_of_day",
+        "label": "Time of Day",
+        "type": "enum",
+        "options": ["Morning", "Afternoon", "Evening", "Bedtime"],
+        "required": true,
+        "listDisplay": true,
+        "sortable": true
+      },
+      {
+        "key": "date",
+        "label": "Date",
+        "type": "date",
+        "required": true,
+        "sortable": true
+      },
+      {
+        "key": "taken",
+        "label": "Taken",
+        "type": "checked"
+      },
+      {
+        "key": "priority",
+        "label": "Importance",
+        "type": "priority"
+      },
+      {
+        "key": "notes",
+        "label": "Notes",
+        "type": "text"
+      }
+    ]
+  }
+}
